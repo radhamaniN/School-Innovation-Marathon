@@ -1,2 +1,3 @@
-# School-Innovation-Marathon
-Arduino and ESP8266 based innovation marathon project. STEM and robotics project developed for school innovation marathon. Smart automation project using NodeMCU and sensors. IoT-based robotics solution for real-world applications.
+# School-Innovation-Marathon - SmartShauch
+Develop a touch-free smart system to automate flushing, eliminate
+odours, and sterilize surfaces, ensuring clean and hygienic public toilets for all users.
